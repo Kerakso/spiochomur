@@ -37,7 +37,7 @@ export default function Home() {
   const valentineComponent = () => {
     return (
       <div className="flex flex-col items-center"><h1 className="m-5 font-semibold text-2xl">Hola hola, nie tak szybko 🙄</h1>
-        <p className="text-gray-500">{valentineCountdown()}</p>
+        <p className="text-gray-500 text-center">{valentineCountdown()}</p>
       </div>
     );
   }
